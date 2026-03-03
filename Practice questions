@@ -1,0 +1,12 @@
+1) The Nautilus DevOps team is diving into Kubernetes for application management. One team member has a task to create a pod according to the details below: Create a pod named pod-httpd using the httpd image with the latest tag. Ensure to specify the tag as httpd:latest. Set the app label to httpd_app, and name the container as httpd-container. Note: The kubectl utility on jump_host is configured to operate with the Kubernetes cluster.
+2) The Nautilus DevOps team is delving into Kubernetes for app management. One team member needs to create a deployment following these details: Create a deployment named httpd to deploy the application httpd using the image httpd:latest (ensure to specify the tag) Note: The kubectl utility on jump_host is set up to interact with the Kubernetes cluster.
+3) The Nautilus DevOps team has noticed performance issues in some Kubernetes-hosted applications due to resource constraints. To address this, they plan to set limits on resource utilization. Here are the details:
+
+
+Create a pod named httpd-pod with a container named httpd-container. Use the httpd image with the latest tag (specify as httpd:latest). Set the following resource limits:
+
+Requests: Memory: 15Mi, CPU: 100m
+
+Limits: Memory: 20Mi, CPU: 100m
+
+Note: The kubectl utility on jump_host is configured to operate with the Kubernetes cluster.

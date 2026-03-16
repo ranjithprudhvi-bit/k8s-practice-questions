@@ -10,3 +10,5 @@ Requests: Memory: 15Mi, CPU: 100m
 Limits: Memory: 20Mi, CPU: 100m
 
 Note: The kubectl utility on jump_host is configured to operate with the Kubernetes cluster.
+
+4) The Nautilus DevOps team is gearing up to deploy applications on a Kubernetes cluster for migration purposes. A team member has been tasked with creating a ReplicaSet outlined below: Create a ReplicaSet using nginx image with latest tag (ensure to specify as nginx:latest) and name it nginx-replicaset. Apply labels: app as nginx_app, type as front-end. Name the container nginx-container. Ensure the replica count is 4.
